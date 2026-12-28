@@ -1,5 +1,7 @@
 # Dead Letter
 
+![Dead Letter gameplay screenshot](Pier07.png)
+
 Launch DeadLetter.app on macOS. This short original isometric story begins on Pier 07, where a courier receives his own death notice. There is no timer, combat or camera movement.
 
 Click a label, diamond or character to approach and interact. Click the deck to walk. Choose dialogue with the mouse or number keys. Escape closes conversations. J opens field notes and restart. M toggles rain and walking animation. S toggles audio. Control-Command-F switches fullscreen. Audio begins after a click.
