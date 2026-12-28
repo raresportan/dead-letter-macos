@@ -1,0 +1,77 @@
+<style>
+#game-loading {
+  --load-background: radial-gradient(ellipse at 50% 43%, #274458, #081323 71%);
+  --load-text: #e8dfc8;
+}
+#game-loading .load-art {
+  position: relative;
+  width: 79px;
+  height: 48px;
+  border: 1px solid #d5bd98;
+  border-radius: 4px;
+  background:
+    linear-gradient(34deg, transparent 49%, #8c7655 50%, transparent 52%) bottom left / 50% 100% no-repeat,
+    linear-gradient(-34deg, transparent 49%, #8c7655 50%, transparent 52%) bottom right / 50% 100% no-repeat,
+    #d7bc91;
+  box-shadow: 0 7px 21px #0008;
+  animation: dead-letter-delivery 1.65s ease-in-out infinite;
+}
+#game-loading .load-art::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 10px;
+  background: #fae3b5;
+  clip-path: polygon(0 0, 100% 0, 50% 84%);
+}
+#game-loading .load-art::after {
+  content: "";
+  position: absolute;
+  top: 21px;
+  left: 31px;
+  width: 15px;
+  height: 15px;
+  border-radius: 50%;
+  background: #a13e37;
+  box-shadow: inset 0 0 0 2px #c46c53, 0 1px 3px #31241c85;
+}
+@keyframes dead-letter-delivery {
+  0%, 100% { transform: translate(-9px, 2px) rotate(-5deg); }
+  50% { transform: translate(9px, -4px) rotate(5deg); }
+}
+#game-loading {
+  position: fixed;
+  inset: 0;
+  z-index: 20;
+  display: grid;
+  place-content: center;
+  justify-items: center;
+  gap: 24px;
+  padding: 24px;
+  background: var(--load-background);
+  color: var(--load-text);
+  text-align: center;
+  font: 1.15rem/1.35 Georgia, serif;
+  letter-spacing: .035em;
+}
+#game-loading p { margin: 0; }
+#game-loading button {
+  padding: .5em 1.1em;
+  border: 1px solid currentColor;
+  border-radius: 6px;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+#game-loading.load-failed .load-art { display: none; }
+@media (prefers-reduced-motion: reduce) {
+  #game-loading .load-art,
+  #game-loading .load-art i { animation: none; }
+}
+</style>
+<div id="game-loading">
+  <div class="load-art" aria-hidden="true"></div>
+  <p role="status">Loading Dead Letter…</p>
+  <button type="button" hidden>Retry</button>
+</div>
+<script defer src="loading.js"></script>

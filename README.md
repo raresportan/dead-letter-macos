@@ -1,6 +1,12 @@
 # Dead Letter
 
+[Play in browser](https://raresportan.github.io/dead-letter-macos/)
+
 ![Dead Letter gameplay screenshot](Pier07.png)
+
+## Install for offline play
+
+Open [the browser game](https://raresportan.github.io/dead-letter-macos/) while online. Use the install option in Chrome or Edge, or **File → Add to Dock** in Safari on Mac. Open the installed game once while online. When **Ready to play offline** appears, you can launch it without a connection.
 
 Launch DeadLetter.app on macOS. This short original isometric story begins on Pier 07, where a courier receives his own death notice. There is no timer, combat or camera movement.
 
